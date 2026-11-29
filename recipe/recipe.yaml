@@ -36,7 +36,7 @@ requirements:
     - implot >=1.0,<1.1
     - libvulkan-headers
     - libvulkan-loader
-    - vulkanscenegraph >=1.1.13
+    - vulkanscenegraph
   run_exports:
     - ${{ pin_subpackage('vsgimgui', upper_bound='x.x') }}
 
